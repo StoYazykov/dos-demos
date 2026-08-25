@@ -25,4 +25,3 @@ shr al, 7
 stosb
 jmp a
 seed dw 0A000h
-color db 0Eh
